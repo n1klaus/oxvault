@@ -37,15 +37,15 @@
     "lint": "ray lint"
   },
   "dependencies": {
-    "@raycast/api": "2.7.3",
+    "@raycast/api": "2.15.1",
     "@oxvault/shared": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
+    "@types/node": "26.6.11",
     "@types/react": "19.3.0",
     "@raycast/eslint-config": "2.2.0",
-    "eslint": "10.12.0",
-    "prettier": "3.9.10",
+    "eslint": "10.16.0",
+    "prettier": "3.10.2",
     "typescript": "7.0.2"
   }
 }
